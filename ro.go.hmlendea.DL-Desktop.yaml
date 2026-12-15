@@ -30,9 +30,9 @@ modules:
         --set-key "Exec" --set-value "dl-desktop" --set-key "Icon" --set-value "${FLATPAK_ID}"
     sources:
       - type: file
-        url: https://github.com/hmlendea/dl-desktop/releases/download/v4.3.2/dl-desktop_4.3.2_linux_x64.zip
+        url: https://github.com/hmlendea/dl-desktop/releases/download/v4.4.0/dl-desktop_4.4.0_linux_x64.zip
         dest-filename: dl-desktop.zip
-        sha256: 9a52a0459e4b135ac977893b91d7d4281445cd730b21ab944f9be10a8d6901f1
+        sha256: e596619198eebec11f6eb5ea754e3a432722b24cda81805ed43b903089785c10
         x-checker-data:
           type: json
           url: https://api.github.com/repos/hmlendea/dl-desktop/releases/latest
@@ -66,9 +66,9 @@ modules:
         --set-key "Exec" --set-value "dl-desktop" --set-key "Icon" --set-value "${FLATPAK_ID}"
     sources:
       - type: file
-        url: https://github.com/hmlendea/dl-desktop/releases/download/v4.3.2/dl-desktop_4.3.2_linux_arm64.zip
+        url: https://github.com/hmlendea/dl-desktop/releases/download/v4.4.0/dl-desktop_4.4.0_linux_arm64.zip
         dest-filename: dl-desktop.zip
-        sha256: 630ed6acef0d2b6b3a8cb7caff51edbf983cf918926895925a1394a4aa2afddd
+        sha256: 9c9148b6e20f490e7a6d7b1eb015059b0794b6ba430d3aa0be5811ea5d0ea9db
         x-checker-data:
           type: json
           url: https://api.github.com/repos/hmlendea/dl-desktop/releases/latest
